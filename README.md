@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assets/banner.jpg" alt="Profile banner" width="100%" />
+  <img src="assets/banner.gif" alt="Profile banner" width="100%" />
 </h1>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="mailto:xuxiangyi53@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-xuxiangyi53@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="mailto:2723085283@qq.com"><img alt="QQ Mail" src="https://img.shields.io/badge/QQ%20Mail-2723085283@qq.com-12B7F5?style=flat-square" /></a>
+  <a href="mailto:2723085283@qq.com"><img alt="QQ Mail" src="https://img.shields.io/badge/QQ%20Mail-2723085283@qq.com-12B7F5?style=flat-square&logo=qq&logoColor=white" /></a>
 </p>
 
 ## 🌱 About me
