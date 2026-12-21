@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assets/banner.svg" alt="Dark travel route banner" width="100%" />
+  <img src="assets/banner.jpg" alt="Profile banner" width="100%" />
 </h1>
 
 <p align="center">
@@ -60,7 +60,7 @@ With a book in hand, Jazz and R&B on, and the next trip on my mind, I'm happiest
 ![Dify](https://img.shields.io/badge/Dify-Workflow-6C4CF1?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![REST API](https://img.shields.io/badge/REST-API-0078D4?style=flat-square)
+![REST API](https://img.shields.io/badge/REST-API-0078D4?style=flat-square&logo=rest&logoColor=white)
 
 ## 🔗 Links
 
