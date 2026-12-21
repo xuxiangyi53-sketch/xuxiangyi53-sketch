@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assets/banner.png" alt="Dark travel route banner" width="100%" />
+  <img src="assets/banner.svg" alt="Dark travel route banner" width="100%" />
 </h1>
 
 <p align="center">
