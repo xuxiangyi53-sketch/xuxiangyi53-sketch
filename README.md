@@ -3,12 +3,11 @@
 </h1>
 
 <p align="center">
-  <b>Mia Xu · 徐湘怡</b> — building AI travel agents that turn loose preferences into a day-by-day plan.
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&pause=1100&center=true&vCenter=true&width=660&lines=Hi%2C+I%27m+Mia+Xu;I+turn+my+ideas+into+little+demos+%26+skills;Reading+Music+Travel+Exploring+new+fields" alt="Typing intro" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/xuxiangyi53-sketch/ai-travel-agent"><img alt="Project repo" src="https://img.shields.io/badge/Repo-ai--travel--agent-blue?style=flat-square" /></a>
-  <img alt="Tests passing" src="https://img.shields.io/badge/tests-210%20passing-2ea44f?style=flat-square" />
+  <b>Mia Xu · 徐湘怡</b>
 </p>
 
 <p align="center">
@@ -16,25 +15,32 @@
   <a href="mailto:2723085283@qq.com"><img alt="QQ Mail" src="https://img.shields.io/badge/QQ%20Mail-2723085283@qq.com-12B7F5?style=flat-square" /></a>
 </p>
 
-## 🌍 About me
+## 🌱 About me
 
-- Mia Xu (徐湘怡), building AI agent and full-stack side projects.
-- Focus: LLM workflow orchestration, rule-based scheduling solvers, and map-driven web interfaces that make travel planning usable.
+<p align="center">
+I'm Mia — I like to chase an idea until it turns into a small working demo or skill.<br/>
+With a book in hand, Jazz and R&B on, and the next trip on my mind, I'm happiest digging into something new to explore.
+</p>
 
-## 🚀 Featured project — 巷味旅行 · AI Travel Planner
+### ✨ A little about me
 
-**[ai-travel-agent](https://github.com/xuxiangyi53-sketch/ai-travel-agent)**
+- 🛠️ Turn my own inspiration into demos, mini tools and skills
+- 📚 Reading — favorite writers Hermann Hesse and Albert Camus
+- 🎵 Music — Jazz and R&B, the soundtrack for everything I do
+- ✈️ Travel — planning the next trip before the last one ends
+- 🔭 Exploring new fields — learning just for the sake of it
 
-A local-first Flask + vanilla JavaScript travel planning workbench: Dify workflows generate candidate spots, trains, stays and meals, while a local solver turns the user's selection into a deterministic daily itinerary.
+## 🧪 Currently tinkering
 
-**Highlights**
+- AI agent workflows and orchestration
+- Rule-based scheduling solvers
+- Map-driven web interfaces
 
-- 🧭 **Local solver** — day / POI caps, lunch & dinner constraints, meal-type and time-of-day rules, opening-hours windows, and must-go strong constraints; LLM patch proposals go through rule validation and fall back to deterministic parsing on failure.
-- 🚆 **Transport & place data** — 12306 public ticket/fares, Tongcheng public flight pages, Amap POI and maps, and weather; unknown pricing or hours stay `unknown` instead of being guessed.
-- 🗺️ **Workbench UX** — categorized spots with search, filter and favorites, an itinerary basket, map-linked results, and customer profile / pace preferences passed to the solver adapter.
-- ✅ **210 tests passing** — backend 46, solver 134, frontend JS 30.
+## 🗂️ Things I've built
 
-## 🛠️ Tech stack
+- **[巷味旅行 · ai-travel-agent](https://github.com/xuxiangyi53-sketch/ai-travel-agent)** — an AI travel planner: Dify workflows generate candidates, a local solver builds the daily itinerary. 210 tests passing.
+
+## 🛠️ Toolbox
 
 **Languages & backend**
 
@@ -56,14 +62,7 @@ A local-first Flask + vanilla JavaScript travel planning workbench: Dify workflo
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST-API-0078D4?style=flat-square)
 
-## 🧭 Currently exploring
-
-- AI agent workflows and Dify orchestration
-- Rule engines / scheduling solvers and evaluation harnesses
-- Map-driven frontend interaction
-
 ## 🔗 Links
 
 - GitHub: [xuxiangyi53-sketch](https://github.com/xuxiangyi53-sketch)
 - Email: [xuxiangyi53@gmail.com](mailto:xuxiangyi53@gmail.com) · [2723085283@qq.com](mailto:2723085283@qq.com)
-- Project: [ai-travel-agent](https://github.com/xuxiangyi53-sketch/ai-travel-agent)
